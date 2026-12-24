@@ -3,7 +3,7 @@ from telegram import Update
 from telegram.ext import Application, CommandHandler, ContextTypes
 
 BOT_TOKEN = os.getenv("BOT_TOKEN")
-ADMIN_ID = int(os.getenv("ADMIN_ID", "8662835888"))
+ADMIN_ID = int(os.getenv("ADMIN_ID", ""))8662835888
 
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
